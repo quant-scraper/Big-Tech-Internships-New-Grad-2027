@@ -4,14 +4,14 @@ Every open internship and graduate role at 59 big tech companies, read from each
 
 From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Quant Internships & Graduate Roles](https://github.com/quant-scraper/Quant-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**1,365** internships · **664** graduate roles · updated 2026-12-16 02:19 UTC
+**1,365** internships · **664** graduate roles · updated 2026-12-16 05:03 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
-| Engineering & technology | [752](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=AMER) | [240](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=EMEA) | [543](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=APAC) | [1539](https://quant-scraper.com/big-tech?for=students&discipline=technology) |
-| Research | [296](https://quant-scraper.com/big-tech?for=students&discipline=research&region=AMER) | [52](https://quant-scraper.com/big-tech?for=students&discipline=research&region=EMEA) | [64](https://quant-scraper.com/big-tech?for=students&discipline=research&region=APAC) | [413](https://quant-scraper.com/big-tech?for=students&discipline=research) |
+| Engineering & technology | [752](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=AMER) | [240](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=EMEA) | [542](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=APAC) | [1538](https://quant-scraper.com/big-tech?for=students&discipline=technology) |
+| Research | [297](https://quant-scraper.com/big-tech?for=students&discipline=research&region=AMER) | [52](https://quant-scraper.com/big-tech?for=students&discipline=research&region=EMEA) | [64](https://quant-scraper.com/big-tech?for=students&discipline=research&region=APAC) | [414](https://quant-scraper.com/big-tech?for=students&discipline=research) |
 | Product | [25](https://quant-scraper.com/big-tech?for=students&discipline=product&region=AMER) | [8](https://quant-scraper.com/big-tech?for=students&discipline=product&region=EMEA) | [8](https://quant-scraper.com/big-tech?for=students&discipline=product&region=APAC) | [44](https://quant-scraper.com/big-tech?for=students&discipline=product) |
 | Design | [29](https://quant-scraper.com/big-tech?for=students&discipline=design&region=AMER) | [2](https://quant-scraper.com/big-tech?for=students&discipline=design&region=EMEA) | [2](https://quant-scraper.com/big-tech?for=students&discipline=design&region=APAC) | [33](https://quant-scraper.com/big-tech?for=students&discipline=design) |
 
@@ -25,8 +25,8 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
   - [Product](#product--internships) (35)
   - [Design](#design--internships) (24)
 - [Graduate roles](#graduate-roles) (664)
-  - [Engineering & technology](#engineering--technology--graduate-roles) (562)
-  - [Research](#research--graduate-roles) (84)
+  - [Engineering & technology](#engineering--technology--graduate-roles) (561)
+  - [Research](#research--graduate-roles) (85)
   - [Product](#product--graduate-roles) (9)
   - [Design](#design--graduate-roles) (9)
 
@@ -878,10 +878,10 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **[Riot Games](https://quant-scraper.com/companies/riotgames)** | [Data Engineering Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) | Los Angeles | USD 110k–144k | Dec 8 |
 | **[Tencent](https://quant-scraper.com/companies/tencent)** | [Data & AI Analytics Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data---AI-Analytics-Intern_R108391) | Singapore | — | Nov 19 |
 | ↳ | [WeChat - Data & AI Analytics Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/WeChat---Data---AI-Analytics-Intern_R108390) | Singapore | — | Nov 19 |
-| **[Shopee](https://quant-scraper.com/companies/shopee)** | [Backend Engineer Intern, Data Infrastructure - Big Data Platform (Spring 2027)](https://careers.shopee.sg/job-detail/J02212745/) | Singapore | — | Nov 16 |
 | **[Intel](https://quant-scraper.com/companies/intel)** | [AI Data Science / Software Engineering PhD Intern New 2027](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139) | Hillsboro | USD 171k | Nov 16 |
 | ↳ | [AI Data Science / Software Engineering PhD Intern New 2027](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140) | Hillsboro | USD 171k | Nov 16 |
 | ↳ | [AI Data Science / Software Engineering PhD Intern New 2027](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) | Hillsboro | USD 171k | Nov 16 |
+| **[Shopee](https://quant-scraper.com/companies/shopee)** | [Backend Engineer Intern, Data Infrastructure - Big Data Platform (Spring 2027)](https://careers.shopee.sg/job-detail/J02212745/) | Singapore | — | Nov 16 |
 | **[Coinbase](https://quant-scraper.com/companies/coinbase)** | [Analytics Engineer Intern](https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471) | New York | USD 104k | Oct 30 |
 | **[Amazon](https://quant-scraper.com/companies/amazon)** | [Data Engineer Internship - 2027 (US)](https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) | Seattle | — | Sep 18 |
 | **[Arm](https://quant-scraper.com/companies/arm)** | [Software Engineering Intern - Workflow Monitoring and Analytics](https://careers.arm.com/job/sophia-antipolis/software-engineering-intern-workflow-monitoring-and-analytics/33099/102035670144) | Sophia Antipolis | — | — |
@@ -1600,7 +1600,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 ### Engineering & technology — graduate roles
 
 <details open>
-<summary><b>Software</b> (164)</summary>
+<summary><b>Software</b> (163)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
@@ -1648,7 +1648,6 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | ↳ | [Software Development Engineer - 2027](https://www.amazon.jobs/en/jobs/10595320/software-development-engineer-2027) | Tel Aviv | — | Nov 3 |
 | ↳ | [Software Development Engineer - 2027](https://www.amazon.jobs/en/jobs/10594271/software-development-engineer-2027) | Iași | — | Nov 2 |
 | ↳ | [Software Development Engineer - 2027](https://www.amazon.jobs/en/jobs/10593539/software-development-engineer-2027) | Berlin, Munich | — | Oct 30 |
-| **Microsoft** | [Software Engineer 2 - Agentic Sandbox](https://apply.careers.microsoft.com/careers/job/1970393557046974) | Shanghai | — | Oct 29 |
 | **[Stripe](https://quant-scraper.com/companies/stripe)** | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130876) | Bangalore | — | Oct 28 |
 | **Amazon** | [Software Development Engineer - 2027](https://www.amazon.jobs/en/jobs/10590145/software-development-engineer-2027) | Barcelona, Madrid | — | Oct 27 |
 | ↳ | [Software Development Engineer - 2027](https://www.amazon.jobs/en/jobs/10590147/software-development-engineer-2027) | Bristol, Edinburgh +3 | — | Oct 27 |
@@ -2268,7 +2267,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 ### Research — graduate roles
 
 <details open>
-<summary><b>AI / ML</b> (70)</summary>
+<summary><b>AI / ML</b> (71)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
@@ -2276,7 +2275,8 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **[Adobe](https://quant-scraper.com/companies/adobe)** | [2027 University Graduate - Research Scientist/Engineer](https://careers.adobe.com/us/en/job/R173582) | Seattle | USD 128k–239k | Dec 8 |
 | ↳ | [2027 University Graduate - Research Scientist/Engineer](https://careers.adobe.com/us/en/job/R173589) | San Jose | USD 128k–239k | Dec 2 |
 | ↳ | [2027 University Graduate - Research Scientist/Engineer](https://careers.adobe.com/us/en/job/R173600) | San Francisco | USD 128k–239k | Dec 2 |
-| **NVIDIA** | [Research Scientist, AI and Systems Security - PhD New College Grad 2026](https://jobs.nvidia.com/careers/job/893397711585) | Westford, Santa Clara | USD 168k–264k | Nov 25 |
+| **NVIDIA** | [PhD Research Scientist, Fundamental Generative AI - New College Grad 2026](https://jobs.nvidia.com/careers/job/893397928927) | Santa Clara | — | Nov 25 |
+| ↳ | [Research Scientist, AI and Systems Security - PhD New College Grad 2026](https://jobs.nvidia.com/careers/job/893397711585) | Westford, Santa Clara | USD 168k–264k | Nov 25 |
 | ↳ | [Research Scientist, Electronic Design Automation - New College Grad 2026](https://jobs.nvidia.com/careers/job/893393263747) | Santa Clara | USD 168k–264k | Nov 25 |
 | ↳ | [Research Scientist, Fundamental Generative AI - New College Grad 2026](https://jobs.nvidia.com/careers/job/893393154096) | Santa Clara | USD 168k–264k | Nov 25 |
 | ↳ | [Research Scientist, Physical AI - Foundation Models - PhD New College Grad 2026](https://jobs.nvidia.com/careers/job/893394590339) | Santa Clara | USD 168k–264k | Nov 25 |
