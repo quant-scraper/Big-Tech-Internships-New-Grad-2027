@@ -4,14 +4,14 @@ Every open internship and graduate role at 59 big tech companies, read from each
 
 From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Quant Internships & Graduate Roles](https://github.com/quant-scraper/Quant-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**1,369** internships · **658** graduate roles · updated 2026-12-24 03:18 UTC
+**1,370** internships · **656** graduate roles · updated 2026-12-24 12:31 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
-| Engineering & technology | [725](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=AMER) | [240](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=EMEA) | [546](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=APAC) | [1515](https://quant-scraper.com/big-tech?for=students&discipline=technology) |
-| Research | [305](https://quant-scraper.com/big-tech?for=students&discipline=research&region=AMER) | [53](https://quant-scraper.com/big-tech?for=students&discipline=research&region=EMEA) | [66](https://quant-scraper.com/big-tech?for=students&discipline=research&region=APAC) | [425](https://quant-scraper.com/big-tech?for=students&discipline=research) |
+| Engineering & technology | [723](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=AMER) | [240](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=EMEA) | [546](https://quant-scraper.com/big-tech?for=students&discipline=technology&region=APAC) | [1513](https://quant-scraper.com/big-tech?for=students&discipline=technology) |
+| Research | [305](https://quant-scraper.com/big-tech?for=students&discipline=research&region=AMER) | [54](https://quant-scraper.com/big-tech?for=students&discipline=research&region=EMEA) | [66](https://quant-scraper.com/big-tech?for=students&discipline=research&region=APAC) | [426](https://quant-scraper.com/big-tech?for=students&discipline=research) |
 | Product | [27](https://quant-scraper.com/big-tech?for=students&discipline=product&region=AMER) | [7](https://quant-scraper.com/big-tech?for=students&discipline=product&region=EMEA) | [16](https://quant-scraper.com/big-tech?for=students&discipline=product&region=APAC) | [53](https://quant-scraper.com/big-tech?for=students&discipline=product) |
 | Design | [30](https://quant-scraper.com/big-tech?for=students&discipline=design&region=AMER) | [2](https://quant-scraper.com/big-tech?for=students&discipline=design&region=EMEA) | [2](https://quant-scraper.com/big-tech?for=students&discipline=design&region=APAC) | [34](https://quant-scraper.com/big-tech?for=students&discipline=design) |
 
@@ -19,13 +19,13 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 
 ## Contents
 
-- [Internships](#internships) (1,369)
+- [Internships](#internships) (1,370)
   - [Engineering & technology](#engineering--technology--internships) (968)
-  - [Research](#research--internships) (332)
+  - [Research](#research--internships) (333)
   - [Product](#product--internships) (44)
   - [Design](#design--internships) (25)
-- [Graduate roles](#graduate-roles) (658)
-  - [Engineering & technology](#engineering--technology--graduate-roles) (547)
+- [Graduate roles](#graduate-roles) (656)
+  - [Engineering & technology](#engineering--technology--graduate-roles) (545)
   - [Research](#research--graduate-roles) (93)
   - [Product](#product--graduate-roles) (9)
   - [Design](#design--graduate-roles) (9)
@@ -40,6 +40,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
 | **[Adobe](https://quant-scraper.com/companies/adobe)** | [2027 Intern - GTM AI Engineer Intern](https://careers.adobe.com/us/en/job/R173509) | San Jose | USD 79k–106k | Dec 23 |
+| **[Intel](https://quant-scraper.com/companies/intel)** | [AI Software Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837) | Shanghai | — | Dec 22 |
 | **[NVIDIA](https://quant-scraper.com/companies/nvidia)** | [Technical Marketing Engineer Intern, Physical AI - Summer 2027](https://jobs.nvidia.com/careers/job/893399523589) | Santa Clara | USD 42k–148k | Dec 22 |
 | **[PayPal](https://quant-scraper.com/companies/paypal)** | [Machine Learning, AI Intern](https://paypal.eightfold.ai/careers/job/274924213809) | Bangalore, Chennai | — | Dec 22 |
 | **[Waymo](https://quant-scraper.com/companies/waymo)** | [2027 Summer Intern, MS/PhD, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Mountain View | USD 146k–177k | Dec 21 |
@@ -48,9 +49,9 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **[AMD](https://quant-scraper.com/companies/amd)** | [2027 Summer Intern - Enterprise AI Internship](https://careers.amd.com/jobs/89966) | Taipei | — | Dec 17 |
 | ↳ | [2027 Taiwan Summer Intern - AI and Data for Semiconductor Manufacturing and Test](https://careers.amd.com/jobs/114903) | Hsinchu | — | Dec 17 |
 | **[Apple](https://quant-scraper.com/companies/apple)** | [AI Developer Intern - LLM](https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm) | Shanghai | — | Dec 17 |
-| **[Intel](https://quant-scraper.com/companies/intel)** | [AI/LLM Engineering PhD Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233) | Hillsboro | — | Dec 17 |
 | **[Arm](https://quant-scraper.com/companies/arm)** | [Edge AI Engineering Intern](https://careers.arm.com/job/shanghai/edge-ai-engineering-intern/33099/104688921040) | Shanghai | — | Dec 16 |
 | **Apple** | [Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding](https://jobs.apple.com/en-us/details/200698170/machine-learning-engineer-intern-speech-synthesis-and-audio-understanding) | Zurich | — | Dec 16 |
+| **Intel** | [AI/LLM Engineering PhD Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233) | Hillsboro | — | Dec 16 |
 | **NVIDIA** | [AI Acceleration and Optimization Intern - 2027](https://jobs.nvidia.com/careers/job/893399327305) | Hanoi, Ho Chi Minh City | — | Dec 16 |
 | ↳ | [AI Factory Digital Twin Intern - Summer 2027](https://jobs.nvidia.com/careers/job/893399358776) | Santa Clara | USD 42k–196k | Dec 16 |
 | ↳ | [Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027](https://jobs.nvidia.com/careers/job/893399358779) | Santa Clara | USD 42k–196k | Dec 16 |
@@ -60,15 +61,14 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **[TikTok](https://quant-scraper.com/companies/tiktok)** | [Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start](https://lifeattiktok.com/search/7717552744619428101) | San Jose | USD 94k | Dec 11 |
 | ↳ | [Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7716921021072296245) | San Jose | USD 94k–125k | Dec 11 |
 | ↳ | [Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD)](https://lifeattiktok.com/search/7717553051272661253) | San Jose | USD 125k | Dec 11 |
-| **Intel** | [AI intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shenzhen/AI-intern_JR0289828) | Shenzhen | — | Dec 11 |
 | **NVIDIA** | [AI Engineering Intern, Speech Recognition](https://jobs.nvidia.com/careers/job/893399232889) | Ho Chi Minh City | — | Dec 11 |
 | ↳ | [Software Engineer Intern, AI Agent Platform - Summer 2027](https://jobs.nvidia.com/careers/job/893399232872) | Ho Chi Minh City, Hanoi | — | Dec 11 |
 | **Waymo** | [2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training](https://careers.withwaymo.com/jobs?gh_jid=8283558) | Mountain View | USD 177k | Dec 10 |
+| **Intel** | [AI intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shenzhen/AI-intern_JR0289828) | Shenzhen | — | Dec 10 |
 | **Apple** | [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte) | Munich | — | Dec 10 |
 | **NVIDIA** | [Deep Learning Algorithm Engineering Intern - 2027](https://jobs.nvidia.com/careers/job/893399212221) | Warsaw | — | Dec 10 |
 | ↳ | [Deep Learning Performance Intern - 2027](https://jobs.nvidia.com/careers/job/893399211714) | Shanghai | — | Dec 10 |
 | ↳ | [Arch Intern, AI Video Enhancement - 2027](https://jobs.nvidia.com/careers/job/893399185442) | Shanghai | — | Dec 9 |
-| **Intel** | [AI Software Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837) | Shanghai | — | Dec 8 |
 | **[MongoDB](https://quant-scraper.com/companies/mongodb)** | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940) | New York | USD 52k–69k | Dec 8 |
 | **[Riot Games](https://quant-scraper.com/companies/riotgames)** | [Machine Learning Engineering Intern (Masters/PhD) - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771) | Los Angeles | USD 166k | Dec 8 |
 | **[Pinterest](https://quant-scraper.com/companies/pinterest)** | [Software Engineer Intern, AI Enablement (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | San Francisco, Seattle | USD 99k–132k | Dec 7 |
@@ -284,10 +284,10 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **Uber** | [2027 Software Engineering Internship, Chile](https://jobs.uber.com/en/jobs/305814/) | Santiago | — | Dec 18 |
 | **[Anduril](https://quant-scraper.com/companies/anduril)** | [2027 Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | Washington, D.C. | — | Dec 16 |
 | **TikTok** | [Software Engineer Intern (Video-on-Demand Algorithm) - 2027 Summer](https://lifeattiktok.com/search/7670281449669790005) | San Jose | USD 94k | Dec 16 |
-| **[Intel](https://quant-scraper.com/companies/intel)** | [Software Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982) | Gdańsk | — | Dec 16 |
 | **Shopee** | [Backend Engineer Intern, Digital Bank (Spring 2027)](https://careers.shopee.sg/job-detail/J02223111/) | Singapore | — | Dec 16 |
 | **[NVIDIA](https://quant-scraper.com/companies/nvidia)** | [Software Engineering Intern, Cosmos Engineering - 2027](https://jobs.nvidia.com/careers/job/893399327306) | Hanoi, Ho Chi Minh City | — | Dec 16 |
 | **[Qualcomm](https://quant-scraper.com/companies/qualcomm)** | [FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona](https://careers.qualcomm.com/careers/job/446722367577) | Spain (anywhere) | — | Dec 16 |
+| **[Intel](https://quant-scraper.com/companies/intel)** | [Software Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982) | Gdańsk | — | Dec 15 |
 | **NVIDIA** | [Software Engineering Intern - 2027](https://jobs.nvidia.com/careers/job/893398530082) | Munich | — | Dec 15 |
 | **Amazon** | [SDE I Intern](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | Bangalore, Hyderabad +3 | — | Dec 14 |
 | **Shopee** | [Backend Engineer Intern, Marketplace Promotion (Spring 2027)](https://careers.shopee.sg/job-detail/J02222072/) | Singapore | — | Dec 11 |
@@ -501,7 +501,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
-| **[Intel](https://quant-scraper.com/companies/intel)** | [High Speed SerDes Analog Physical Design Layout PEY](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101) | Toronto | — | Dec 24 |
+| **[Intel](https://quant-scraper.com/companies/intel)** | [High Speed SerDes Analog Physical Design Layout PEY](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101) | Toronto | — | Dec 23 |
 | **[Cisco](https://quant-scraper.com/companies/cisco)** | [Analog Design Student - Israel - ETR](https://careers.cisco.com/global/en/job/2035273) | Caesarea | — | Dec 20 |
 | **[AMD](https://quant-scraper.com/companies/amd)** | [2027 Summer Intern - Silicon Design Engineer](https://careers.amd.com/jobs/91252) | Hsinchu | — | Dec 17 |
 | ↳ | [2027 Summer Intern - Silicon Design Engineer](https://careers.amd.com/jobs/89093) | Taipei | — | Dec 17 |
@@ -516,8 +516,8 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **NVIDIA** | [ASIC Intern - AI Design Agents, 2027](https://jobs.nvidia.com/careers/job/893399185451) | Shanghai | — | Dec 9 |
 | ↳ | [Design Verification Intern - 2027](https://jobs.nvidia.com/careers/job/893399185515) | Shanghai | — | Dec 9 |
 | ↳ | [Mixed Signal Design Engineer (RDSS Intern)](https://jobs.nvidia.com/careers/job/893399187288) | Hsinchu, Taipei | — | Dec 9 |
-| **Intel** | [SOC Design Verification Intern (2026 intern)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) | Santa Clara | USD 106k | Dec 4 |
-| **NVIDIA** | [Signal and Power Integrity Engineer (RDSS Intern)](https://jobs.nvidia.com/careers/job/893399054513) | Taipei, Hsinchu | — | Dec 4 |
+| ↳ | [Signal and Power Integrity Engineer (RDSS Intern)](https://jobs.nvidia.com/careers/job/893399054513) | Taipei, Hsinchu | — | Dec 4 |
+| **Intel** | [SOC Design Verification Intern (2026 intern)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) | Santa Clara | USD 106k | Dec 3 |
 | **[Anduril](https://quant-scraper.com/companies/anduril)** | [2027 Optical Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) | Boulder, Waltham | USD 58k–94k | Dec 2 |
 | **NVIDIA** | [Developer Technology Intern, AI SoC Performance - 2027](https://jobs.nvidia.com/careers/job/893399060206) | Würselen | — | Dec 2 |
 | ↳ | [Digital Design Verification Engineer (RDSS Intern)](https://jobs.nvidia.com/careers/job/893399054511) | Hsinchu, Taipei | — | Dec 2 |
@@ -633,7 +633,6 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
-| **[Intel](https://quant-scraper.com/companies/intel)** | [Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427) | Kiryat Gat | — | Dec 24 |
 | **[Tencent](https://quant-scraper.com/companies/tencent)** | [(Tencent Cloud 2028 Bright Star Program) Site Reliability Engineer Intern, International Services](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Site-Reliability-Engineer-Intern--International-Services_R108532) | Singapore | — | Dec 21 |
 | ↳ | [(Tencent Cloud 2028 Bright Star Program) Site Reliability Engineer Intern, International Services](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Malaysia-Kuala-Lumpur/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Site-Reliability-Engineer-Intern--International-Services_R108531) | Kuala Lumpur | — | Dec 21 |
 | **[Qualcomm](https://quant-scraper.com/companies/qualcomm)** | [FY27 Intern - Radio Interface Design Engineer Intern - 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) | Nuremberg | — | Dec 21 |
@@ -648,7 +647,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **NVIDIA** | [System Software Engineer (RDSS Intern)](https://jobs.nvidia.com/careers/job/893399148840) | Taipei | — | Dec 8 |
 | **[Arm](https://quant-scraper.com/companies/arm)** | [CPU DevOps Intern for Verification](https://careers.arm.com/job/sophia-antipolis/cpu-devops-intern-for-verification/33099/102172017328) | Sophia Antipolis | — | Dec 4 |
 | **Shopee** | [Network Engineer Internship (Start Jan 2027)](https://careers.shopee.sg/job-detail/J02219835/) | Bangkok | — | Dec 4 |
-| **Intel** | [Linux Kernel Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698) | Gdańsk | — | Dec 3 |
+| **[Intel](https://quant-scraper.com/companies/intel)** | [Linux Kernel Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698) | Gdańsk | — | Dec 2 |
 | **[Anduril](https://quant-scraper.com/companies/anduril)** | [2027 Business Systems Engineer Intern - AES](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) | Costa Mesa | — | Dec 1 |
 | **AWS** | [Data Center Operations Tech Intern](https://www.amazon.jobs/en/jobs/10617526/data-center-operations-tech-intern) | Kuala Lumpur | — | Dec 1 |
 | **NVIDIA** | [Software Engineer Intern - Test Infrastructure](https://jobs.nvidia.com/careers/job/893399016923) | Würselen | — | Nov 30 |
@@ -659,6 +658,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **NVIDIA** | [Enterprise Platform Technical Marketing Engineer Intern - Summer 2027](https://jobs.nvidia.com/careers/job/893397828680) | Santa Clara | USD 42k–148k | Nov 25 |
 | ↳ | [NVIDIA 2027 Internships: Systems Software Engineering](https://jobs.nvidia.com/careers/job/893397026201) | Santa Clara | USD 42k–148k | Nov 25 |
 | ↳ | [Performance Engineering Intern, Platform Performance and Power - Spring 2027](https://jobs.nvidia.com/careers/job/893398660009) | Santa Clara | USD 42k–148k | Nov 25 |
+| **Intel** | [Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427) | Kiryat Gat | — | Nov 24 |
 | **AWS** | [Data Center Infra Engineer - 2027 Internship](https://www.amazon.jobs/en/jobs/10612531/data-center-infra-engineer-2027-internship) | Dubai | — | Nov 24 |
 | **Autodesk** | [Intern, DevOps - Stagiaire, DevOps](https://jobs.autodesk.com/careers/job/1443154637901) | Montreal | — | Nov 20 |
 | **Qualcomm** | [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) | Nuremberg | — | Nov 20 |
@@ -787,14 +787,14 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 </details>
 
 <details>
-<summary><b>Support</b> (32)</summary>
+<summary><b>Support</b> (31)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
-| **[Intel](https://quant-scraper.com/companies/intel)** | [TEG Equipment Technician Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/TEG-Equipment-Technician-Intern_JR0290261) | Penang | — | Dec 22 |
 | **[AWS](https://quant-scraper.com/companies/aws)** | [Data Centre Technician - 2027 Internship](https://www.amazon.jobs/en/jobs/10635380/data-centre-technician-2027-internship) | Paris | — | Dec 22 |
+| **[Intel](https://quant-scraper.com/companies/intel)** | [TEG Equipment Technician Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/TEG-Equipment-Technician-Intern_JR0290261) | Penang | — | Dec 21 |
 | **[Qualcomm](https://quant-scraper.com/companies/qualcomm)** | [Support Engineering Intern](https://careers.qualcomm.com/careers/job/446722818022) | Tijuana | — | Dec 18 |
-| **Intel** | [Manufacturing Technician Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Manufacturing-Technician-Intern_JR0289900) | Kulim | — | Dec 16 |
+| **Intel** | [Manufacturing Technician Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Manufacturing-Technician-Intern_JR0289900) | Kulim | — | Dec 15 |
 | **AWS** | [Data Center Engineering Operations Technician - 2027 Internship, DCEO](https://www.amazon.jobs/en/jobs/10629362/data-center-engineering-operations-technician-2027-internship-dceo) | Tel Aviv | — | Dec 15 |
 | **[Shopee](https://quant-scraper.com/companies/shopee)** | [Helpdesk Internship (Start Jan 2027)](https://careers.shopee.sg/job-detail/J02163110/) | Bangkok | — | Dec 3 |
 | **[Amazon](https://quant-scraper.com/companies/amazon)** | [【Class of 2029 / Internship】Operations Engineer Intern](https://www.amazon.jobs/en/jobs/10618656/class-of-2029-internship-operations-engineer-intern) | Tokyo | — | Dec 2 |
@@ -822,7 +822,6 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **Shopee** | [Helpdesk Engineer Intern - IT (JKT)](https://careers.shopee.sg/job-detail/J02151166/) | Jakarta | — | — |
 | ↳ | [Helpdesk Engineer Intern - IT (Solo)](https://careers.shopee.sg/job-detail/J02192810/) | Solo | — | — |
 | **[Tencent](https://quant-scraper.com/companies/tencent)** | [IT Operations Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-2) | Palo Alto | USD 56k–106k | — |
-| ↳ | [IT Operations Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/IT-Operations-Intern_R107720) | Palo Alto | USD 58k–125k | — |
 
 </details>
 
@@ -833,7 +832,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 |---|---|---|---|---|
 | **[Apple](https://quant-scraper.com/companies/apple)** | [Advanced Manufacturing Engineer Intern - iPhone](https://jobs.apple.com/en-us/details/200698699/advanced-manufacturing-engineer-intern-iphone) | Shanghai | — | Dec 23 |
 | **[Intel](https://quant-scraper.com/companies/intel)** | [Module Engineering Undergraduate Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Module-Engineering-Undergraduate-Intern_JR0289911) | Kulim | — | Dec 22 |
-| ↳ | [Practical Engineering Student for Mechanical Team - Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Mechanical-Team---Kiryat-Gat_JR0290256) | Kiryat Gat | — | Dec 21 |
+| ↳ | [Practical Engineering Student for Mechanical Team - Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Mechanical-Team---Kiryat-Gat_JR0290256) | Kiryat Gat | — | Dec 20 |
 | **[Shopee](https://quant-scraper.com/companies/shopee)** | [Backend Engineer Intern, Agent Harness (Spring 2027)](https://careers.shopee.sg/job-detail/J02222518/) | Singapore | — | Dec 14 |
 | **[Amazon](https://quant-scraper.com/companies/amazon)** | [Aerospace Manufacturing Engineer Intern - Summer 2027](https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027) | Redmond, Bellevue +2 | — | Dec 14 |
 | **[Google](https://quant-scraper.com/companies/google)** | [Thermal Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/119242841661547206-thermal-engineering-intern-phd-summer-2027) | Taipei | — | Nov 24 |
@@ -860,6 +859,42 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **[Meta](https://quant-scraper.com/companies/meta)** | [Materials Engineer Intern- Surface Finishing, Coating (PhD)](https://www.metacareers.com/jobs/1128496099859192/) | Sunnyvale | USD 88k–152k | — |
 | ↳ | [Quality & Reliability Engineering Intern](https://www.metacareers.com/jobs/1624891432439039/) | Sunnyvale | USD 80k–143k | — |
 | ↳ | [Structural Design Engineer - FEA (Intern)](https://www.metacareers.com/jobs/1763344164969127/) | Sunnyvale, Redmond +1 | USD 88k–152k | — |
+
+</details>
+
+<details>
+<summary><b>Security</b> (28)</summary>
+
+| Company | Role | Location | Salary | Posted |
+|---|---|---|---|---|
+| **[Snowflake](https://quant-scraper.com/companies/snowflake)** | [Software Engineer Intern - Warsaw Security](https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52) | Warsaw | — | Dec 24 |
+| **[PayPal](https://quant-scraper.com/companies/paypal)** | [Cyber Security Engineer - Intern](https://paypal.eightfold.ai/careers/job/274924182109) | Bangalore | — | Dec 22 |
+| **[Coinbase](https://quant-scraper.com/companies/coinbase)** | [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | New York | USD 125k | Dec 12 |
+| **[AWS](https://quant-scraper.com/companies/aws)** | [Associate Engagement Manager Intern- National Security, AWS Professional Services](https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services) | Arlington | — | Dec 11 |
+| **[Shopee](https://quant-scraper.com/companies/shopee)** | [Security Engineer Intern - SOC Analyst (Spring 2027)](https://careers.shopee.sg/job-detail/J02221472/) | Singapore | — | Dec 10 |
+| **[Salesforce](https://quant-scraper.com/companies/salesforce)** | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | Bellevue, San Francisco | USD 89k–108k | Dec 10 |
+| **PayPal** | [Cybersecurity Risk Intern](https://paypal.eightfold.ai/careers/job/274923244897) | Singapore | — | Dec 7 |
+| ↳ | [Cybersecurity Risk Intern](https://paypal.eightfold.ai/careers/job/274923178573) | Sydney | — | Dec 7 |
+| **[Apple](https://quant-scraper.com/companies/apple)** | [2027 Apple Internship - Information Systems and Technology (Security)](https://jobs.apple.com/en-us/details/200697663/2027-apple-internship-information-systems-and-technology-security) | Singapore | — | Dec 4 |
+| **PayPal** | [Cyber Defense Intern](https://paypal.eightfold.ai/careers/job/274923244904) | Singapore | — | Nov 30 |
+| **[TikTok](https://quant-scraper.com/companies/tiktok)** | [Backend Software Engineer - Intern (TikTok Privacy and Security) - 2027 Start](https://lifeattiktok.com/search/7711598958485408053) | Singapore | — | Nov 26 |
+| **Shopee** | [Cybersecurity Engineer Intern (Web Security) - Information Security (Spring 2027)](https://careers.shopee.sg/job-detail/J02211849/) | Singapore | — | Nov 12 |
+| ↳ | [Security Engineer Intern (Infrastructure Security) - Information Security (Spring 2027)](https://careers.shopee.sg/job-detail/J02211839/) | Singapore | — | Nov 12 |
+| **Salesforce** | [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Bellevue, San Francisco | USD 89k–108k | Oct 30 |
+| **[Figma](https://quant-scraper.com/companies/figma)** | [PhD Intern, Security Engineer (2027)](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | San Francisco, New York | USD 154k | Oct 28 |
+| **AWS** | [Associate Delivery Consultant Intern, National Security, AWS Professional Services](https://www.amazon.jobs/en/jobs/10585775/associate-delivery-consultant-intern-national-security-aws-professional-services) | Arlington | — | Oct 21 |
+| **[Adobe](https://quant-scraper.com/companies/adobe)** | [2027 Intern - Security Engineer](https://careers.adobe.com/us/en/job/R173001) | San Jose | USD 79k–106k | Oct 20 |
+| ↳ | [2027 Intern - Security Engineer](https://careers.adobe.com/us/en/job/R173000) | Lehi | USD 79k–106k | Oct 19 |
+| **[Amazon](https://quant-scraper.com/companies/amazon)** | [Security Engineer Internship - 2027 (US)](https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us) | Seattle | — | Sep 22 |
+| **[Qualcomm](https://quant-scraper.com/companies/qualcomm)** | [Security (Product, Systems, Cyber) Engineering Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720740636) | San Diego | — | Sep 18 |
+| **[Palantir](https://quant-scraper.com/companies/palantir)** | [Information Security Engineer, Internship](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) | New York | USD 126k | Aug 3, 2022 |
+| **[Atlassian](https://quant-scraper.com/companies/atlassian)** | [Security Engineer Intern, 2027 Summer U.S.](https://www.atlassian.com/company/careers/details/26267) | Seattle, San Francisco | — | — |
+| **[Meta](https://quant-scraper.com/companies/meta)** | [Detection & Response Security Engineer, Intern (Summer 2027)](https://www.metacareers.com/jobs/1677981003713152/) | New York | USD 88k–136k | — |
+| ↳ | [Enterprise Security Engineer, Intern (Summer 2027)](https://www.metacareers.com/jobs/1079627324896327/) | Menlo Park, New York | USD 88k–136k | — |
+| ↳ | [Security Engineer Posture Management, Intern (Summer 2027)](https://www.metacareers.com/jobs/1359570553913180/) | New York | USD 88k–136k | — |
+| **[Tencent](https://quant-scraper.com/companies/tencent)** | [Cyber Security Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/Cyber-Security-Intern_R108126) | London | — | — |
+| **TikTok** | [Backend Software Engineer Intern (TikTok-Privacy and Security) - 2027 Summer](https://lifeattiktok.com/search/7667935739300317493) | San Jose | USD 94k | — |
+| ↳ | [Cybersecurity Engineer Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7674823238794873093) | Singapore | — | — |
 
 </details>
 
@@ -895,41 +930,6 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | ↳ | [Data Warehouse Engineer Intern (Data Platform, TikTok LIVE) - 2027 Start](https://lifeattiktok.com/search/7664898680073652485) | Singapore | — | — |
 | ↳ | [Data Warehouse Engineer Intern (Data Platform, TikTok PGC) - 2027 Start](https://lifeattiktok.com/search/7665187512814881029) | Singapore | — | — |
 | ↳ | [Data Warehouse Engineer Intern (Data Platform, TikTok User Growth) - 2027 Start](https://lifeattiktok.com/search/7665271933388589317) | Singapore | — | — |
-
-</details>
-
-<details>
-<summary><b>Security</b> (27)</summary>
-
-| Company | Role | Location | Salary | Posted |
-|---|---|---|---|---|
-| **[PayPal](https://quant-scraper.com/companies/paypal)** | [Cyber Security Engineer - Intern](https://paypal.eightfold.ai/careers/job/274924182109) | Bangalore | — | Dec 22 |
-| **[Coinbase](https://quant-scraper.com/companies/coinbase)** | [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | New York | USD 125k | Dec 12 |
-| **[AWS](https://quant-scraper.com/companies/aws)** | [Associate Engagement Manager Intern- National Security, AWS Professional Services](https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services) | Arlington | — | Dec 11 |
-| **[Shopee](https://quant-scraper.com/companies/shopee)** | [Security Engineer Intern - SOC Analyst (Spring 2027)](https://careers.shopee.sg/job-detail/J02221472/) | Singapore | — | Dec 10 |
-| **[Salesforce](https://quant-scraper.com/companies/salesforce)** | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | Bellevue, San Francisco | USD 89k–108k | Dec 10 |
-| **PayPal** | [Cybersecurity Risk Intern](https://paypal.eightfold.ai/careers/job/274923244897) | Singapore | — | Dec 7 |
-| ↳ | [Cybersecurity Risk Intern](https://paypal.eightfold.ai/careers/job/274923178573) | Sydney | — | Dec 7 |
-| **[Apple](https://quant-scraper.com/companies/apple)** | [2027 Apple Internship - Information Systems and Technology (Security)](https://jobs.apple.com/en-us/details/200697663/2027-apple-internship-information-systems-and-technology-security) | Singapore | — | Dec 4 |
-| **PayPal** | [Cyber Defense Intern](https://paypal.eightfold.ai/careers/job/274923244904) | Singapore | — | Nov 30 |
-| **[TikTok](https://quant-scraper.com/companies/tiktok)** | [Backend Software Engineer - Intern (TikTok Privacy and Security) - 2027 Start](https://lifeattiktok.com/search/7711598958485408053) | Singapore | — | Nov 26 |
-| **Shopee** | [Cybersecurity Engineer Intern (Web Security) - Information Security (Spring 2027)](https://careers.shopee.sg/job-detail/J02211849/) | Singapore | — | Nov 12 |
-| ↳ | [Security Engineer Intern (Infrastructure Security) - Information Security (Spring 2027)](https://careers.shopee.sg/job-detail/J02211839/) | Singapore | — | Nov 12 |
-| **Salesforce** | [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Bellevue, San Francisco | USD 89k–108k | Oct 30 |
-| **[Figma](https://quant-scraper.com/companies/figma)** | [PhD Intern, Security Engineer (2027)](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | San Francisco, New York | USD 154k | Oct 28 |
-| **AWS** | [Associate Delivery Consultant Intern, National Security, AWS Professional Services](https://www.amazon.jobs/en/jobs/10585775/associate-delivery-consultant-intern-national-security-aws-professional-services) | Arlington | — | Oct 21 |
-| **[Adobe](https://quant-scraper.com/companies/adobe)** | [2027 Intern - Security Engineer](https://careers.adobe.com/us/en/job/R173001) | San Jose | USD 79k–106k | Oct 20 |
-| ↳ | [2027 Intern - Security Engineer](https://careers.adobe.com/us/en/job/R173000) | Lehi | USD 79k–106k | Oct 19 |
-| **[Amazon](https://quant-scraper.com/companies/amazon)** | [Security Engineer Internship - 2027 (US)](https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us) | Seattle | — | Sep 22 |
-| **[Qualcomm](https://quant-scraper.com/companies/qualcomm)** | [Security (Product, Systems, Cyber) Engineering Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720740636) | San Diego | — | Sep 18 |
-| **[Palantir](https://quant-scraper.com/companies/palantir)** | [Information Security Engineer, Internship](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) | New York | USD 126k | Aug 3, 2022 |
-| **[Atlassian](https://quant-scraper.com/companies/atlassian)** | [Security Engineer Intern, 2027 Summer U.S.](https://www.atlassian.com/company/careers/details/26267) | Seattle, San Francisco | — | — |
-| **[Meta](https://quant-scraper.com/companies/meta)** | [Detection & Response Security Engineer, Intern (Summer 2027)](https://www.metacareers.com/jobs/1677981003713152/) | New York | USD 88k–136k | — |
-| ↳ | [Enterprise Security Engineer, Intern (Summer 2027)](https://www.metacareers.com/jobs/1079627324896327/) | Menlo Park, New York | USD 88k–136k | — |
-| ↳ | [Security Engineer Posture Management, Intern (Summer 2027)](https://www.metacareers.com/jobs/1359570553913180/) | New York | USD 88k–136k | — |
-| **[Tencent](https://quant-scraper.com/companies/tencent)** | [Cyber Security Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/Cyber-Security-Intern_R108126) | London | — | — |
-| **TikTok** | [Backend Software Engineer Intern (TikTok-Privacy and Security) - 2027 Summer](https://lifeattiktok.com/search/7667935739300317493) | San Jose | USD 94k | — |
-| ↳ | [Cybersecurity Engineer Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7674823238794873093) | Singapore | — | — |
 
 </details>
 
@@ -1021,8 +1021,8 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
 | **[Qualcomm](https://quant-scraper.com/companies/qualcomm)** | [FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France](https://careers.qualcomm.com/careers/job/446721911135) | Issy-les-Moulineaux, Lannion | — | Dec 23 |
-| **[Intel](https://quant-scraper.com/companies/intel)** | [TEG Equipment Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/TEG-Equipment-Engineering-Intern_JR0290262) | Penang | — | Dec 22 |
 | **[Apple](https://quant-scraper.com/companies/apple)** | [Internship - Cellular Protocol](https://jobs.apple.com/en-us/details/200687446/internship-cellular-protocol) | Munich | — | Dec 21 |
+| **[Intel](https://quant-scraper.com/companies/intel)** | [TEG Equipment Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/TEG-Equipment-Engineering-Intern_JR0290262) | Penang | — | Dec 21 |
 | **[Grab](https://quant-scraper.com/companies/grab)** | [Intern (GIP) - Strategy & Planning (Solo)](https://jobs.smartrecruiters.com/Grab/744000167799665) | Solo | — | Dec 18 |
 | **[Waymo](https://quant-scraper.com/companies/waymo)** | [2027 Summer Intern, MS/PhD, Sensor Performance Engineer](https://careers.withwaymo.com/jobs?gh_jid=8319171) | Mountain View | USD 146k–177k | Dec 17 |
 | **[AMD](https://quant-scraper.com/companies/amd)** | [2027 Summer Intern - GPU Quality Debug Engineer](https://careers.amd.com/jobs/90304) | — | — | Dec 17 |
@@ -1036,10 +1036,9 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **Apple** | [Internship - Modem Functional Test - Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200688136/internship-modem-functional-test-wireless-technologies-ecosystems) | Munich | — | Dec 7 |
 | **[AWS](https://quant-scraper.com/companies/aws)** | [Risk Specialist Intern 2027](https://www.amazon.jobs/en/jobs/10621841/risk-specialist-intern-2027) | Amsterdam | — | Dec 7 |
 | **NVIDIA** | [NVIDIA 2027 Summer Internships: Ph.D. Engineering](https://jobs.nvidia.com/careers/job/893397112665) | Santa Clara | USD 79k–196k | Dec 3 |
-| **Intel** | [Practical Engineering Student for Intel Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554) | Kiryat Gat | — | Nov 30 |
-| ↳ | [Foundry APAC Debug and Failure Analysis Technology Development Fault Isolation Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Foundry-APAC-Debug-and-Failure-Analysis-Technology-Development-Fault-Isolation-Intern_JR0289614) | Penang | — | Nov 27 |
+| **Intel** | [Practical Engineering Student for Intel Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554) | Kiryat Gat | — | Nov 29 |
+| ↳ | [Foundry APAC Debug and Failure Analysis Technology Development Fault Isolation Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Foundry-APAC-Debug-and-Failure-Analysis-Technology-Development-Fault-Isolation-Intern_JR0289614) | Penang | — | Nov 26 |
 | **[Google](https://quant-scraper.com/companies/google)** | [Numerical Simulation Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/82387470938710726-numerical-simulation-intern-phd-summer-2027) | Taipei | — | Nov 25 |
-| **Intel** | [Practical Engineering Student Working in Shifts - Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426) | Kiryat Gat | — | Nov 25 |
 | **NVIDIA** | [Image and Data Processing Libraries Intern](https://jobs.nvidia.com/careers/job/893397913168) | Warsaw, Berlin | — | Nov 25 |
 | ↳ | [Image and Data Processing Libraries Intern](https://jobs.nvidia.com/careers/job/893397913215) | Warsaw | — | Nov 25 |
 | ↳ | [Math Device Extension Libraries Intern - 2027](https://jobs.nvidia.com/careers/job/893398376147) | Warsaw, Courbevoie | — | Nov 25 |
@@ -1050,6 +1049,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **Intel** | [Practical Engineering Student - Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401) | Kiryat Gat | — | Nov 24 |
 | ↳ | [Yield Defect Metrology Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Yield-Defect-Metrology-Engineering-Intern_JR0289000-1) | Penang | — | Nov 24 |
 | ↳ | [Package Failure Analysis Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Package-Failure-Analysis-Engineer-Intern_JR0289210) | Kulim | — | Nov 24 |
+| ↳ | [Practical Engineering Student Working in Shifts - Kiryat Gat](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426) | Kiryat Gat | — | Nov 24 |
 | **NVIDIA** | [Product Test Engineer (RDSS Intern)](https://jobs.nvidia.com/careers/job/893398881662) | Hsinchu | — | Nov 23 |
 | ↳ | [Test Methodology Engineer (RDSS Intern)](https://jobs.nvidia.com/careers/job/893398776655) | Hsinchu | — | Nov 18 |
 | ↳ | [Test Methodology Engineer (RDSS Intern)](https://jobs.nvidia.com/careers/job/893398776461) | Hsinchu | — | Nov 18 |
@@ -1109,19 +1109,19 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 ### Research — internships
 
 <details open>
-<summary><b>AI / ML</b> (220)</summary>
+<summary><b>AI / ML</b> (219)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
 | **[Tencent](https://quant-scraper.com/companies/tencent)** | [Researcher Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1) | Palo Alto | USD 80k–125k | Dec 24 |
 | **[Waymo](https://quant-scraper.com/companies/waymo)** | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232) | Mountain View | USD 146k–177k | Dec 23 |
 | **[Microsoft](https://quant-scraper.com/companies/microsoft)** | [Research Intern - Algorithms for Inference Acceleration](https://apply.careers.microsoft.com/careers/job/1970393557141678) | Mountain View | USD 82k–175k | Dec 21 |
-| **[Intel](https://quant-scraper.com/companies/intel)** | [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) | Munich | — | Dec 19 |
 | **[Meta](https://quant-scraper.com/companies/meta)** | [Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)](https://www.metacareers.com/jobs/2700681457060166/) | London | — | Dec 18 |
 | ↳ | [Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI](https://www.metacareers.com/jobs/1584010830440215/) | Zurich | — | Dec 18 |
 | **[Block](https://quant-scraper.com/companies/block)** | [Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)](https://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) | San Francisco | — | Dec 18 |
 | ↳ | [Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)](https://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) | Toronto | — | Dec 18 |
 | **[Google](https://quant-scraper.com/companies/google)** | [Research Scientist PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/116926126638408390-research-scientist-phd-intern-summer-2027) | Hyderabad | — | Dec 18 |
+| **[Intel](https://quant-scraper.com/companies/intel)** | [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) | Munich | — | Dec 18 |
 | **Meta** | [Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)](https://www.metacareers.com/jobs/1559676779328422/) | Burlingame | — | Dec 18 |
 | **[Qualcomm](https://quant-scraper.com/companies/qualcomm)** | [FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam](https://careers.qualcomm.com/careers/job/446722813260) | Amsterdam | — | Dec 18 |
 | **Microsoft** | [Applied Science: PhD Internship Opportunities - Multiple Locations](https://apply.careers.microsoft.com/careers/job/1970393556986140) | Redmond, Mountain View | USD 82k–175k | Dec 17 |
@@ -1136,8 +1136,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | **Microsoft** | [Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) | Redmond | USD 82k–175k | Dec 15 |
 | **[NVIDIA](https://quant-scraper.com/companies/nvidia)** | [Applied Physics ML Research Intern - Summer 2027](https://jobs.nvidia.com/careers/job/893399263535) | Santa Clara | USD 42k–196k | Dec 15 |
 | **[Salesforce](https://quant-scraper.com/companies/salesforce)** | [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) | Singapore | — | Dec 15 |
-| **Tencent** | [Research Engineer Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Research-Engineer-Intern_R108449) | Singapore | — | Dec 14 |
-| **Intel** | [Research PhD Intern - AI Systems](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305) | Hillsboro | — | Dec 12 |
+| **Intel** | [Research PhD Intern - AI Systems](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305) | Hillsboro | — | Dec 11 |
 | **[Bloomberg](https://quant-scraper.com/companies/bloomberg)** | [BloombergNEF - Country Transition Research Internship (São Paulo)](https://bloomberg.avature.net/careers/JobDetail/BloombergNEF-Country-Transition-Research-Internship-S-o-Paulo/46404) | Sao Paulo | — | Dec 10 |
 | **Meta** | [Research Scientist Intern, Image Sensor Design and Characterization (PhD)](https://www.metacareers.com/jobs/2317716962106354/) | Redmond | USD 88k–152k | Dec 10 |
 | **NVIDIA** | [Research Intern, AI Agent Evaluation and Generation - Summer 2027](https://jobs.nvidia.com/careers/job/893399225293) | Santa Clara | USD 79k–196k | Dec 10 |
@@ -1375,10 +1374,11 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 </details>
 
 <details>
-<summary><b>Robotics</b> (27)</summary>
+<summary><b>Robotics</b> (28)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
+| **[Microsoft](https://quant-scraper.com/companies/microsoft)** | [Research Internship - Robotics and Control](https://apply.careers.microsoft.com/careers/job/1970393557158988) | Cambridge | — | Dec 24 |
 | **[Amazon](https://quant-scraper.com/companies/amazon)** | [2027 Applied Scientist internship - Frontier AI & Robotics](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) | Zurich | — | Dec 18 |
 | **[Meta](https://quant-scraper.com/companies/meta)** | [Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)](https://www.metacareers.com/jobs/1019098644606906/) | Menlo Park | USD 92k–152k | Dec 16 |
 | **[NVIDIA](https://quant-scraper.com/companies/nvidia)** | [Research Intern, Robotics - 2027](https://jobs.nvidia.com/careers/job/893399168407) | Singapore | — | Dec 9 |
@@ -1450,12 +1450,13 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 </details>
 
 <details>
-<summary><b>Software</b> (7)</summary>
+<summary><b>Software</b> (8)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
+| **[Tencent](https://quant-scraper.com/companies/tencent)** | [3D Graphics & Geometry Research Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME-3D-Graphics---Geometry-Research-Intern_R108313) | Singapore | — | Dec 24 |
 | **[Meta](https://quant-scraper.com/companies/meta)** | [Research Scientist Intern, Perception, Displays and Graphics (PhD)](https://www.metacareers.com/jobs/1500136678656794/) | Sunnyvale | USD 92k–152k | Nov 17 |
-| **[Tencent](https://quant-scraper.com/companies/tencent)** | [Game Research & Development Intern, Engine Research](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1) | Los Angeles | USD 58k–125k | — |
+| **Tencent** | [Game Research & Development Intern, Engine Research](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1) | Los Angeles | USD 58k–125k | — |
 | ↳ | [Game Research & Development Intern, Engine Research](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363-1) | Bellevue | USD 58k–125k | — |
 | ↳ | [Game Research & Development Intern, Engine Research](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Australia-New-South-Wales-Sydney/Game-Research---Development-Intern--Engine-Research_R107518-1) | Sydney | — | — |
 | ↳ | [Game Research & Development Intern, Engine Research](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Tokyo-Business-Tower/Game-Research---Development-Intern--Engine-Research_R107024) | Tokyo | — | — |
@@ -1604,7 +1605,7 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 ### Engineering & technology — graduate roles
 
 <details open>
-<summary><b>Software</b> (169)</summary>
+<summary><b>Software</b> (168)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
@@ -1620,7 +1621,6 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 | ↳ | [Software Engineer, Account Authentication](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) | San Mateo | USD 153k–201k | Dec 18 |
 | ↳ | [Software Engineer, Creator Content](https://careers.roblox.com/jobs/8475761?gh_jid=8475761) | San Mateo | USD 153k–201k | Dec 18 |
 | **Microsoft** | [Software Engineer II](https://apply.careers.microsoft.com/careers/job/1970393557132289) | Hyderabad | — | Dec 18 |
-| ↳ | [Software Engineer II](https://apply.careers.microsoft.com/careers/job/1970393557075113) | Redmond | USD 134k–219k | Dec 16 |
 | **Roblox** | [(2027) Software Engineer, Early Career](https://careers.roblox.com/jobs/8072244?gh_jid=8072244) | San Mateo | USD 153k | Dec 16 |
 | **[SpaceX](https://quant-scraper.com/companies/spacex)** | [New Graduate Engineer, Software (Starfall)](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002) | Hawthorne | USD 125k–195k | Dec 16 |
 | ↳ | [New Graduate Engineer, Aerospace Software (Starfall)](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) | Hawthorne | USD 125k–195k | Dec 16 |
@@ -1997,14 +1997,13 @@ From **[QuantScraper](https://quant-scraper.com/big-tech?for=students)**, where 
 </details>
 
 <details>
-<summary><b>Hardware</b> (45)</summary>
+<summary><b>Hardware</b> (44)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
-| **[NVIDIA](https://quant-scraper.com/companies/nvidia)** | [Physical Design Backend Engineer](https://jobs.nvidia.com/careers/job/893399364667) | Tel Aviv | — | Dec 23 |
 | **[AWS](https://quant-scraper.com/companies/aws)** | [【2028年専門学校卒 / 正社員】データセンターエンジニアリングオペレーション(DCEO)](https://www.amazon.jobs/en/jobs/10634051/2028-dceo) | Tokyo | — | Dec 21 |
 | ↳ | [【2028年高専卒 / 正社員】高専採用・自由応募/データセンターエンジニアリングオペレーション(DCEO)](https://www.amazon.jobs/en/jobs/10631737/2028-dceo) | Tokyo | — | Dec 17 |
-| **NVIDIA** | [RTL Power Optimization Engineer - New College Grad 2026](https://jobs.nvidia.com/careers/job/893396498365) | Santa Clara | USD 116k–190k | Dec 11 |
+| **[NVIDIA](https://quant-scraper.com/companies/nvidia)** | [RTL Power Optimization Engineer - New College Grad 2026](https://jobs.nvidia.com/careers/job/893396498365) | Santa Clara | USD 116k–190k | Dec 11 |
 | **AWS** | [【2028年高専卒 / 正社員】高専採用・推薦応募/データセンターエンジニアリングオペレーション(DCEO)](https://www.amazon.jobs/en/jobs/10625227/2028-dceo) | Tokyo | — | Dec 10 |
 | **[Apple](https://quant-scraper.com/companies/apple)** | [Early Career CAD Automation Engineer (Design Verification)](https://jobs.apple.com/en-us/details/200698713/early-career-cad-automation-engineer-design-verification) | St Albans, Cambridge +1 | — | Dec 9 |
 | **NVIDIA** | [ASIC Verification Engineer - New College Grad 2027](https://jobs.nvidia.com/careers/job/893397891459) | Austin, Santa Clara | USD 100k–167k | Dec 9 |
